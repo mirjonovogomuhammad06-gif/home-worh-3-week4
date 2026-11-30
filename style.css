@@ -304,7 +304,7 @@ table{
     text-align: left;
 }
 .tr{
-    background-color: gray;
+    background-color: rgb(197, 191, 191);
     height: 30px;
     text-align: left;
     
@@ -314,7 +314,7 @@ table{
 .box_third{
     display: flex;
     align-items: center;
-    background-color: rgba(234, 242, 245, 1);
+    
     border-radius: 30px;
     padding: 50px 0;
     justify-content: space-evenly;
@@ -356,13 +356,22 @@ gap: 20px;
     justify-content: space-between;
     max-width: 1200px;
     margin: auto;
-    border-top: 1px solid gray;
+   
     margin-top:20px ;
     padding: 20px 0;
 }
 .text5{
     display: flex;
     gap: 100px;
+}
+.td1{
+    border-radius: 10px 0 0 10px;
+}
+.td2{
+    border-radius: 0 10px 10px 0;
+}
+td, th {
+    padding: 15px;
 }
 @media (max-width:500px){
 .text,.bt1{
