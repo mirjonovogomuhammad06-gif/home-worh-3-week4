@@ -138,11 +138,37 @@ span{
     font-size: 46px;
     margin-bottom: 30px;
 }
-
-
-
-
-
+.section3{
+    max-width: 1200px;
+    margin: auto;
+    text-align: center;
+    margin-top: 50px;
+}
+.section3 h1{
+    font-size: 46px;
+}
+.box_in_bottom{
+    background-color: rgba(234, 242, 245, 1);
+    width: 280px;
+    border-radius: 30px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    padding: 50px 0;
+}
+.bottom{
+    display: flex;
+   justify-content: center;
+   gap: 30px;
+    margin-top: 30px;
+}
+.text2{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
 
 @media (max-width:500px){
 .text,.bt1{
@@ -192,5 +218,38 @@ span{
 }
 .section2 h1{
     font-size: 30px;
+}
+.bottom{
+    flex-wrap: wrap;
+}
+
+.box_in_bottom{
+    width: 40%;
+    padding: 30px 0;
+}
+.box_in_bottom p{
+    font-size: 9px;
+}
+.box_in_bottom h3{
+    font-size: 12px;
+}
+.box_in_bottom img{
+    width: 43px;
+}
+.bot1{
+    width: 90%;
+    flex-direction: row;
+    justify-content: space-evenly;
+    text-align: start;
+
+}
+.section3 h1{
+    font-size: 24px;
+}
+.text2 br{
+    display: none;
+}
+.text2 .br{
+    display: block;
 }
 }
