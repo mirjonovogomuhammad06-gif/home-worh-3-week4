@@ -80,6 +80,69 @@ span{
     gap: 10px;
     margin-top: 20px;
 }
+.section2{
+  text-align: center;
+  max-width: 1200px;
+  margin: auto;
+}
+.box_in_section2{
+    text-align: start;
+    background-color: rgba(234, 242, 245, 1);
+    display: flex;
+    justify-content: space-evenly;
+    border-radius: 48px;
+    align-items: center;
+    padding-top: 50px;
+}
+.text1 p{
+    
+    padding: 15px 30px;
+    border-radius: 30px;
+}
+.text1{
+    display: flex;
+    width: 466px;
+    flex-wrap: wrap;
+    gap: 15px;
+    color: white;
+    
+}
+.right2{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+.col1{
+    background-color: rgba(80, 150, 255, 1);
+    
+}
+.col2{
+    background-color: rgba(255, 179, 89, 1);
+}
+.col3{
+    background-color: rgba(255, 111, 80, 1);
+}
+.col4{
+    background-color: rgba(75, 208, 113, 1);
+}
+.col5{
+    background-color: rgba(80, 192, 255, 1);
+}
+.col6{
+    background-color: rgba(75, 119, 185, 1);
+}
+.col7{
+    background-color: rgba(175, 147, 255, 1);
+}
+.section2 h1{
+    font-size: 46px;
+    margin-bottom: 30px;
+}
+
+
+
+
+
 
 @media (max-width:500px){
 .text,.bt1{
@@ -112,5 +175,22 @@ span{
     margin: auto;
     margin-top:20px;
     margin-bottom: 40px;
+}
+.box_in_section2 img, .p{
+    display: none;
+}
+.text1{
+    width: 85%;
+    margin: auto;
+}
+.box_in_section2{
+    width: 90%;
+    margin: auto;
+}
+.text1 p{
+    
+}
+.section2 h1{
+    font-size: 30px;
 }
 }
