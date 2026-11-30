@@ -274,6 +274,10 @@ margin-top: 50px;
 .section7{
     max-width: 1200px;
     margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    margin-top: 50px;
 }
 .box_first{
 display: flex;
@@ -314,6 +318,51 @@ table{
     border-radius: 30px;
     padding: 50px 0;
     justify-content: space-evenly;
+}
+
+.footer{
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    margin-top: 50px;
+}
+.right3{
+    display: flex;
+    gap: 150px;
+}
+.img4{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.left2{
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
+.text3{
+display: flex;
+flex-direction: column;
+gap: 20px;
+}
+.text4{
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
+.bottom2{
+    display: flex;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: auto;
+    border-top: 1px solid gray;
+    margin-top:20px ;
+    padding: 20px 0;
+}
+.text5{
+    display: flex;
+    gap: 100px;
 }
 @media (max-width:500px){
 .text,.bt1{
@@ -466,6 +515,20 @@ gap: 20px;
 .box_third{
     flex-direction: column;
     width: 90%;
+    margin: auto;
+    text-align: center;
+}
+.footer{
+    flex-direction: column;
+  
+}
+.right3{
+    flex-direction: column;
+    text-align: center;
+    gap: 50px;
+}
+.bottom2, .text5{
+    flex-direction: column;
     margin: auto;
     text-align: center;
 }
